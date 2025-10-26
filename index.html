@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="hospitalApp">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Sunshine Hospital</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- AngularJS (the classic one) -->
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+  <script src="js/app.js"></script>
+</head>
+<body ng-controller="MainController">
+  <header class="site-header">
+    <div class="container">
+      <h1>🏥 Sunshine Hospital</h1>
+      <p>Your health, our priority.</p>
+    </div>
+  </header>
+
+  <nav class="site-nav">
+    <div class="container">
+      <a class="active" href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-text">
+        <h2>Compassion. Excellence. Care.</h2>
+        <p>24/7 Emergency | World-class Doctors | Modern Facilities</p>
+      </div>
+      <div class="hero-cta">
+        <a href="services.html" class="btn">Explore Services</a>
+        <a href="contact.html" class="btn btn-outline">Book Appointment</a>
+      </div>
+    </section>
+
+    <section class="api-card">
+      <h3>Welcome Message (from Spring Boot API)</h3>
+      <p class="muted">Live data fetched with AngularJS:</p>
+      <div class="api-result">
+        {{welcomeMessage}}
+      </div>
+    </section>
+
+    <section class="grid-3">
+      <div class="card">
+        <h4>Emergency Care</h4>
+        <p>Rapid response and advanced critical care around the clock.</p>
+      </div>
+      <div class="card">
+        <h4>Diagnostics</h4>
+        <p>State-of-the-art imaging, labs, and screening services.</p>
+      </div>
+      <div class="card">
+        <h4>Specialists</h4>
+        <p>Cardiology, Neurology, Pediatrics, Oncology, and more.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">&copy; 2025 Sunshine Hospital</div>
+  </footer>
+</body>
+</html>
